@@ -76,15 +76,10 @@ female/Hope - Bubbly Gossipy Girly.mp3,female,female,English,mp3,184.1,,,Hope - 
 female/Ivanna - Young Versatile Casual.mp3,female,female,English,mp3,106.5,,,Ivanna - Young Versatile Casual.mp3
 female/Ivy - Sophisticated Sassy Voice.mp3,female,female,English,mp3,152.3,,,Ivy - Sophisticated Sassy Voice.mp3
 female/Jessica Anne Bogart - Eloquent Villain.mp3,female,female,English,mp3,164.5,,,Jessica Anne Bogart - Eloquent Villain.mp3
-female/Kasley Killam - TED Talk Noise and Reverb Reduced.mp3,female,female,English,mp3,628.0,,TED talk clip,Kasley Killam - TED Talk Noise and Reverb Reduced.mp3
-female/Nadine Burke Harris - TED Talk Crowd Reduced.mp3,female,female,English,mp3,784.7,,TED talk clip,Nadine Burke Harris - TED Talk Crowd Reduced.mp3
-female/Nadine Burke Harris - TED Talk Isolated Lead Vocal.mp3,female,female,English,mp3,784.7,,TED talk clip,Nadine Burke Harris - TED Talk Isolated Lead Vocal.mp3
-female/Noushin - Cheeky Smooth Personable.mp3,female,female,English (possible Persian accent),mp3,101.7,yes,confirm accent,Noushin - Cheeky Smooth Personable.mp3
 female/Rhea - Soft Polished Calm.mp3,female,female,English,mp3,187.8,,,Rhea - Soft Polished Calm.mp3
 female/Rose - Interest Freeform Enhanced.wav,female,female,English,wav,1198.4,,"renamed from 'Unknown Speaker' — owner confirmed female, English",Unknown Speaker - Interest Freeform Enhanced.wav
 female/Sara Beery - TEDx Talk.mp3,female,female,English,mp3,784.7,,TEDx talk clip,Sara Beery - TEDx Talk.mp3
 female/Seer Morganna - Intimidating Clear Voice.mp3,female,female,English (character),mp3,142.0,,,Seer Morganna - Intimidating Clear Voice.mp3
-female/Sonja Lyubomirsky - TED Talk.mp3,female,female,English,mp3,313.8,,TED talk clip,Sonja Lyubomirsky - TED Talk.mp3
 female/Victoria - Warm Trustworthy Relatable.mp3,female,female,English,mp3,123.3,,,Victoria - Warm Trustworthy Relatable.mp3
 female/Vivian - Voice Sample.mp3,female,female,English,mp3,31.6,,,Vivian - Voice Sample.mp3
 nigerian/Ayomide FM NG.mp3,nigerian,male,Nigerian English,mp3,117.6,yes,gender inferred,Ayomide FM NG.mp3
@@ -111,6 +106,7 @@ foreign/Lison - Soft Seductive French Accent.mp3,foreign,female,French,mp3,167.0
 foreign/Marcus Portuguese.mp3,foreign,male,Portuguese,mp3,133.7,,,Marcus Portuguese.mp3
 foreign/michheaal germam.mp3,foreign,male,German,mp3,163.7,,,michheaal germam.mp3
 foreign/Naseer.mp3,foreign,male,Arabic/Urdu (assumed),mp3,133.5,yes,language inferred from name,Naseer.mp3
+foreign/Noushin - Cheeky Smooth Personable.mp3,foreign,female,Persian/Farsi (assumed),mp3,101.7,,moved to foreign on owner's instruction,Noushin - Cheeky Smooth Personable.mp3
 foreign/Rayyan - Saudi accent.mp3,foreign,male,Arabic (Saudi),mp3,129.6,,,Rayyan - Saudi accent.mp3
 foreign/Sari - English Arabic Accent storyteller.mp3,foreign,female,Arabic-accented English,mp3,630.7,yes,"accent is Arabic, kept under foreign per category rule",Sari  - English Arabic Accent storyteller.mp3
 foreign/Sofian - Arabic.mp3,foreign,male,Arabic,mp3,170.8,,,Sofian - Arabic.mp3
