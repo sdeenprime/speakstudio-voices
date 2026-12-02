@@ -1,13 +1,13 @@
 # SpeakStudio Voices
 
 Voice library pulled from Google Drive (SpeakStudio → Voices) and reorganised for easy browsing.
-**112 samples · ≈46 MB**
+**103 samples · ≈42 MB**
 
 Old `Premium/` and `Regular/` folders are gone. Everything is grouped by **who the voice is**, not by tier:
 
 ```
 speakstudio-voices/
-├── male/        64 voices — English-language male voices (US, UK, Australian, South African)
+├── male/        55 voices — English-language male voices (US, UK, Australian, South African)
 ├── female/      19 voices — English-language female voices
 ├── nigerian/    15 voices — Nigerian voices (male & female together)
 ├── foreign/     14 voices — non-English accents (Arabic, Persian, German, French, Portuguese, Russian)
@@ -21,24 +21,24 @@ is not English — Arabic, German, French, Portuguese, Russian.
 
 | Category | Total | Gender known | Needs review |
 |---|---|---|---|
-| `male/` | 64 | 59 male · 5 unknown | 5 |
+| `male/` | 55 | 51 male · 4 unknown | 4 |
 | `female/` | 19 | 19 female | 2 |
 | `nigerian/` | 15 | 10 male · 4 female · 1 unknown | 8 |
 | `foreign/` | 14 | 10 male · 3 female · 1 unknown | 5 |
-| **All** | **112** | | **20** |
+| **All** | **103** | | **19** |
 
 ## Highlights per folder
 
-- **male/** — narrators & characters: Jack Bass (gritty storyteller), Clyde (vintage radio), Countdown Casey (radio DJ), Darrick Wilson, The Pharaoh 4, Wise Old Man, Tibrus Quickfoot, Carter (mystery), Jude (British podcaster), Lee (Australian), Kim, Trevor Noah, Tim Ferriss, Oz Pearlman.
+- **male/** — narrators & characters: Jack Bass (gritty storyteller), Clyde (vintage radio), Countdown Casey (radio DJ), Darrick Wilson, The Pharaoh 4, Wise Old Man, Tibrus Quickfoot, Carter (mystery), Jude (British podcaster), Lee (Australian), Trevor Noah, Tim Ferriss, Oz Pearlman.
 - **female/** — Rose, Eliza, Ivy, Hope, Charlotte, Victoria, Rhea, Seer Morganna, Cruella, plus a Sara Beery TEDx clip.
 - **nigerian/** — Jamaldeen, Niyi Adelekan, Olaniyi Victor, Elrufai, Manasseh Mashi, Leo O Anifowose, Nimi Meta, Tanga Wanda, Ayomide FM NG, Dayo NG, olabisi FM NG, ololade, Flourish NG, Manaseh, My Voice.
 - **foreign/** — Arabic (Arab knight, Arabic 3, Rayyan, Sofian, Naseer, Sari), Persian (Noushin), German (helmut, jonarsch, michheaal), French (Lison), Portuguese (Marcus), Russian (Stanislav), Spanish/Portuguese (Carlos).
 
-## 20 files flagged for your ear
+## 19 files flagged for your ear
 
 Gender/accent was inferred from names where the file name didn't say. These need a quick listen — the `needs_review` column in `manifest.csv` marks them:
 
-`male/`: Expressive Narrator, jsaccd, Sage, Surrey, theeconomist
+`male/`: Expressive Narrator, Sage, Surrey, theeconomist
 `female/`: Cass, Ember
 `nigerian/`: Ayomide FM NG, Dayo NG, Flourish NG, Leo O Anifowose, Manaseh, My Voice, olabisi FM NG, Tanga Wanda
 `foreign/`: Arab knight, Arabic 3, Carlos, Naseer, Sari
