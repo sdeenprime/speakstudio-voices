@@ -73,6 +73,7 @@ female/Kasley Killam.mp3,female,female,English,mp3,440.0,,TED talk clip - re-add
 female/Kelly Anne.mp3,female,female,English,mp3,298.5,yes,gender assumed from name,Kelly anne.m4a
 female/Kristen Potter.mp3,female,female,English (American),mp3,347.0,yes,confirm accent,kristen potter.m4a
 female/Lisa Mirror.mp3,female,female,English,mp3,263.6,yes,gender assumed from name,Lisa Mirror.m4a
+female/Lison - Soft Seductive Voice.mp3,female,female,English,mp3,167.0,,"owner confirmed female, English; renamed from '...French Accent'",Lison - Soft Seductive French Accent.mp3
 female/Mabel Granny.mp3,female,female,English (British),mp3,235.9,yes,elderly/granny character - confirm accent,Mabel granny.m4a
 female/Rhea - Soft Polished Calm.mp3,female,female,English,mp3,187.8,,,Rhea - Soft Polished Calm.mp3
 female/Rose - Interest Freeform Enhanced.wav,female,female,English,wav,1198.4,,"renamed from 'Unknown Speaker' — owner confirmed female, English",Unknown Speaker - Interest Freeform Enhanced.wav
@@ -87,9 +88,8 @@ nigerian/Flourish NG.mp3,nigerian,female,Nigerian English,mp3,161.7,yes,gender i
 nigerian/Jamaldeen - Nigerian Voice.mp3,nigerian,male,Nigerian English,mp3,410.3,,,Jamaldeen - Nigerian Voice.mp3
 nigerian/Leo O Anifowose - Voice Sample.mp3,nigerian,male,Nigerian English,mp3,518.9,yes,"Nigerian name, gender inferred",Leo O Anifowose - Voice Sample.mp3
 nigerian/Manaseh - Storytelling.mp3,nigerian,male,Nigerian English,mp3,547.0,yes,"Nigerian name, gender inferred",Manaseh - Storytelling.mp3
-nigerian/Manasseh Mashi - TV Ad Lead Vocals Alternate.m4a,nigerian,male,Nigerian English,m4a,1001.6,,,Manasseh Mashi - TV Ad Lead Vocals Alternate.m4a
+nigerian/Manasseh Mashi - TV Ad Lead Vocals Alternate.mp3,nigerian,male,Nigerian English,mp3,582.2,,m4a transcoded to mp3 (LAME VBR q2); source since removed from Drive,Manasseh Mashi - TV Ad Lead Vocals Alternate.m4a
 nigerian/My Voice - Voice Sample.mp3,nigerian,unknown,Nigerian English,mp3,895.7,yes,owner's own voice - confirm category/gender,My Voice - Voice Sample.mp3
-nigerian/Nimi Meta - Voice Sample.mp3,nigerian,female,Nigerian English,mp3,518.3,,owner confirmed: female,Nimi Meta - Voice Sample.mp3
 nigerian/Niyi Adelekan - Warm Articulate Nigerian International Accent.mp3,nigerian,male,Nigerian English,mp3,1161.2,,,Niyi Adelekan - Warm Articulate Nigerian International Accent.mp3
 nigerian/olabisi FM NG.mp3,nigerian,female,Nigerian English,mp3,160.5,yes,gender inferred,olabisi FM NG.mp3
 nigerian/Olaniyi Victor - Warm Rich Calm.mp3,nigerian,male,Nigerian English,mp3,244.5,,,Olaniyi Victor - Warm Rich Calm.mp3
@@ -100,7 +100,6 @@ foreign/Arabic 3.mp3,foreign,unknown,Arabic,mp3,162.5,yes,gender unknown,Arabic 
 foreign/Carlos.mp3,foreign,male,Spanish/Portuguese (assumed),mp3,43.7,yes,language inferred from name,Carlos.mp3
 foreign/helmut German.mp3,foreign,male,German,mp3,153.8,,,helmut German .mp3
 foreign/jonarsch german.mp3,foreign,male,German,mp3,153.8,,,jonarsch german.mp3
-foreign/Lison - Soft Seductive French Accent.mp3,foreign,female,French,mp3,167.0,,,Lison - Soft Seductive French Accent.mp3
 foreign/Marcus Portuguese.mp3,foreign,male,Portuguese,mp3,133.7,,,Marcus Portuguese.mp3
 foreign/michheaal germam.mp3,foreign,male,German,mp3,163.7,,,michheaal germam.mp3
 foreign/Naseer.mp3,foreign,male,Arabic/Urdu (assumed),mp3,133.5,yes,language inferred from name,Naseer.mp3
