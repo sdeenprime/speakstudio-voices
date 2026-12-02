@@ -14,7 +14,8 @@ speakstudio-voices/
 └── manifest.csv      every file with category, gender, accent, size and review flag
 ```
 
-All audio is **MP3** (44.1 kHz stereo). m4a sources are transcoded with LAME VBR q2 before being committed.
+All audio is **MP3** (44.1 kHz stereo); m4a sources are transcoded with LAME VBR q2 before being committed.
+One legacy file is still WAV: `female/Rose - Interest Freeform Enhanced.wav`.
 
 Rule applied: English and Nigerian voices are **not** foreign. `foreign/` only holds samples whose accent
 is not English — Arabic, German, Portuguese, Russian.
