@@ -1,7 +1,7 @@
 # SpeakStudio Voices
 
 Voice library pulled from Google Drive (SpeakStudio → Voices) and reorganised for easy browsing.
-**98 samples · ≈31 MB**
+**98 samples · ≈35 MB**
 
 Old `Premium/` and `Regular/` folders are gone. Everything is grouped by **who the voice is**, not by tier:
 
