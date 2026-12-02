@@ -1,13 +1,13 @@
 # SpeakStudio Voices
 
 Voice library pulled from Google Drive (SpeakStudio → Voices) and reorganised for easy browsing.
-**103 samples · ≈42 MB**
+**98 samples · ≈31 MB**
 
 Old `Premium/` and `Regular/` folders are gone. Everything is grouped by **who the voice is**, not by tier:
 
 ```
 speakstudio-voices/
-├── male/        55 voices — English-language male voices (US, UK, Australian, South African)
+├── male/        50 voices — English-language male voices (US, UK, Australian, South African)
 ├── female/      19 voices — English-language female voices
 ├── nigerian/    15 voices — Nigerian voices (male & female together)
 ├── foreign/     14 voices — non-English accents (Arabic, Persian, German, French, Portuguese, Russian)
@@ -21,15 +21,15 @@ is not English — Arabic, German, French, Portuguese, Russian.
 
 | Category | Total | Gender known | Needs review |
 |---|---|---|---|
-| `male/` | 55 | 51 male · 4 unknown | 4 |
+| `male/` | 50 | 46 male · 4 unknown | 4 |
 | `female/` | 19 | 19 female | 2 |
 | `nigerian/` | 15 | 10 male · 4 female · 1 unknown | 8 |
 | `foreign/` | 14 | 10 male · 3 female · 1 unknown | 5 |
-| **All** | **103** | | **19** |
+| **All** | **98** | | **19** |
 
 ## Highlights per folder
 
-- **male/** — narrators & characters: Jack Bass (gritty storyteller), Clyde (vintage radio), Countdown Casey (radio DJ), Darrick Wilson, The Pharaoh 4, Wise Old Man, Tibrus Quickfoot, Carter (mystery), Jude (British podcaster), Lee (Australian), Trevor Noah, Tim Ferriss, Oz Pearlman.
+- **male/** — narrators & characters: Jack Bass (gritty storyteller), Clyde (vintage radio), Countdown Casey (radio DJ), Darrick Wilson, The Pharaoh 4, Wise Old Man, Tibrus Quickfoot, Carter (mystery), Jude (British podcaster), Lee (Australian), Tim Ferriss.
 - **female/** — Rose, Eliza, Ivy, Hope, Charlotte, Victoria, Rhea, Seer Morganna, Cruella, plus a Sara Beery TEDx clip.
 - **nigerian/** — Jamaldeen, Niyi Adelekan, Olaniyi Victor, Elrufai, Manasseh Mashi, Leo O Anifowose, Nimi Meta, Tanga Wanda, Ayomide FM NG, Dayo NG, olabisi FM NG, ololade, Flourish NG, Manaseh, My Voice.
 - **foreign/** — Arabic (Arab knight, Arabic 3, Rayyan, Sofian, Naseer, Sari), Persian (Noushin), German (helmut, jonarsch, michheaal), French (Lison), Portuguese (Marcus), Russian (Stanislav), Spanish/Portuguese (Carlos).
@@ -54,7 +54,7 @@ To fix one, move the file and edit its row in `manifest.csv` — or open an issu
 ## Provenance & usage
 
 These are reference clips used for voice design in SpeakStudio. Some are cloned or captured voices of real people
-(Trevor Noah, Tim Ferriss, Jefferson Fisher, Oz Pearlman, TED/TEDx speakers) and fictional characters
+(Tim Ferriss, Jefferson Fisher, TEDx speakers, Morgan Freeman, Kevin Spacey) and fictional characters
 (Frank Underwood, Oliver Queen, Cruella). **This repo is public** — before reusing anything commercially, check
 that you have the rights to the underlying voice, and consider keeping the repo private if the library is
 internal-only.
