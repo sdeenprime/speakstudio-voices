@@ -1,14 +1,14 @@
 # SpeakStudio Voices
 
 Voice library pulled from Google Drive (SpeakStudio → Voices) and reorganised for easy browsing.
-**118 samples · ≈50 MB**
+**116 samples · ≈48 MB**
 
 Old `Premium/` and `Regular/` folders are gone. Everything is grouped by **who the voice is**, not by tier:
 
 ```
 speakstudio-voices/
 ├── male/        64 voices — English-language male voices (US, UK, Australian, South African)
-├── female/      26 voices — English-language female voices
+├── female/      24 voices — English-language female voices
 ├── nigerian/    15 voices — Nigerian voices (male & female together)
 ├── foreign/     13 voices — non-English accents (Arabic, German, French, Portuguese, Russian)
 └── manifest.csv      every file with category, gender, accent, size and review flag
@@ -22,15 +22,15 @@ is not English — Arabic, German, French, Portuguese, Russian.
 | Category | Total | Gender known | Needs review |
 |---|---|---|---|
 | `male/` | 64 | 59 male · 5 unknown | 5 |
-| `female/` | 26 | 26 female | 3 |
+| `female/` | 24 | 24 female | 3 |
 | `nigerian/` | 15 | 10 male · 4 female · 1 unknown | 8 |
 | `foreign/` | 13 | 10 male · 2 female · 1 unknown | 5 |
-| **All** | **118** | | **21** |
+| **All** | **116** | | **21** |
 
 ## Highlights per folder
 
 - **male/** — narrators & characters: Jack Bass (gritty storyteller), Clyde (vintage radio), Countdown Casey (radio DJ), Darrick Wilson, The Pharaoh 4, Wise Old Man, Tibrus Quickfoot, Carter (mystery), Jude (British podcaster), Lee (Australian), Kim, Trevor Noah, Tim Ferriss, Oz Pearlman.
-- **female/** — Rose, Eliza, Ivy, Hope, Gigi, Charlotte, Janice, Victoria, Rhea, Seer Morganna, Cruella, plus TED/TEDx clips (Nadine Burke Harris ×2, Sonja Lyubomirsky, Sara Beery, Kasley Killam).
+- **female/** — Rose, Eliza, Ivy, Hope, Charlotte, Victoria, Rhea, Seer Morganna, Cruella, plus TED/TEDx clips (Nadine Burke Harris ×2, Sonja Lyubomirsky, Sara Beery, Kasley Killam).
 - **nigerian/** — Jamaldeen, Niyi Adelekan, Olaniyi Victor, Elrufai, Manasseh Mashi, Leo O Anifowose, Nimi Meta, Tanga Wanda, Ayomide FM NG, Dayo NG, olabisi FM NG, ololade, Flourish NG, Manaseh, My Voice.
 - **foreign/** — Arabic (Arab knight, Arabic 3, Rayyan, Sofian, Naseer, Sari), German (helmut, jonarsch, michheaal), French (Lison), Portuguese (Marcus), Russian (Stanislav), Spanish/Portuguese (Carlos).
 
