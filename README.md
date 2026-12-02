@@ -1,14 +1,14 @@
 # SpeakStudio Voices
 
 Voice library pulled from Google Drive (SpeakStudio → Voices) and reorganised for easy browsing.
-**113 samples · ≈46 MB**
+**112 samples · ≈46 MB**
 
 Old `Premium/` and `Regular/` folders are gone. Everything is grouped by **who the voice is**, not by tier:
 
 ```
 speakstudio-voices/
 ├── male/        64 voices — English-language male voices (US, UK, Australian, South African)
-├── female/      20 voices — English-language female voices
+├── female/      19 voices — English-language female voices
 ├── nigerian/    15 voices — Nigerian voices (male & female together)
 ├── foreign/     14 voices — non-English accents (Arabic, Persian, German, French, Portuguese, Russian)
 └── manifest.csv      every file with category, gender, accent, size and review flag
@@ -22,10 +22,10 @@ is not English — Arabic, German, French, Portuguese, Russian.
 | Category | Total | Gender known | Needs review |
 |---|---|---|---|
 | `male/` | 64 | 59 male · 5 unknown | 5 |
-| `female/` | 20 | 20 female | 2 |
+| `female/` | 19 | 19 female | 2 |
 | `nigerian/` | 15 | 10 male · 4 female · 1 unknown | 8 |
 | `foreign/` | 14 | 10 male · 3 female · 1 unknown | 5 |
-| **All** | **113** | | **20** |
+| **All** | **112** | | **20** |
 
 ## Highlights per folder
 
